@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entendendo Computadores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Como Funciona um Computador?</h1>
+        <p>Descubra os segredos por trás das máquinas digitais</p>
+    </header>
+
+    <main class="container">
+        <!-- Seção sobre Hardware -->
+        <section class="card">
+            <h2>1. O Hardware (A Parte Física)</h2>
+            <p>Hardware é tudo aquilo que você pode tocar em um computador. São os componentes eletrônicos essenciais.
+            </p>
+
+            <div class="interactive-zone">
+                <button onclick="explicar('cpu')">Ver CPU</button>
+                <button onclick="explicar('ram')">Ver Memória RAM</button>
+                <button onclick="explicar('hd')">Ver Armazenamento</button>
+            </div>
+            <div id="painel-hardware" class="painel-resposta">
+                Clique em um botão acima para ver o detalhe do componente.
+            </div>
+        </section>
+
+        <!-- Seção sobre Software -->
+        <section class="card">
+            <h2>2. O Software (A Parte Lógica)</h2>
+            <p>Software são as instruções e programas que dizem ao hardware o que fazer. Sem ele, o computador é apenas
+                um amontoado de metal.</p>
+            <ul>
+                <li><strong>Sistema Operacional:</strong> Gerencia tudo (Ex: Windows, Linux, macOS).</li>
+                <li><strong>Aplicativos:</strong> Programas para tarefas específicas (Ex: Navegadores, Jogos).</li>
+            </ul>
+        </section>
+
+        <!-- Seção sobre Código Binário -->
+        <section class="card binario-section">
+            <h2>3. A Linguagem da Máquina: Binário</h2>
+            <p>Computadores não entendem palavras ou imagens diretamente. Eles processam tudo usando apenas zeros (0) e
+                uns (1), que representam circuitos elétricos desligados ou ligados.</p>
+            <button id="btn-binario" onclick="alternarBinario()">Simular Impulso Elétrico</button>
+            <div id="status-binario" class="desligado">STATUS: DESLIGADO (0)</div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido para fins educacionais — Guia de Informática</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <p id="pfinal"></p>
+    <p></p>
+</body>
+
+</html>

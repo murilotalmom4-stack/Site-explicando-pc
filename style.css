@@ -1,0 +1,116 @@
+/* Configurações Gerais de Layout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+    padding: 2.5rem 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Container Principal */
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Cartões de Conteúdo */
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: #1e3c72;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #f4f7f6;
+    padding-bottom: 0.5rem;
+}
+
+.card ul {
+    margin-top: 1rem;
+    padding-left: 1.5rem;
+}
+
+.card li {
+    margin-bottom: 0.5rem;
+}
+
+/* Botões Interativos */
+button {
+    background-color: #1e3c72;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    margin: 0.3rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background-color: #2a5298;
+}
+
+/* Painéis de Feedback Dinâmico */
+.painel-resposta {
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color: #eef2f7;
+    border-left: 4px solid #1e3c72;
+    border-radius: 4px;
+    font-style: italic;
+}
+
+/* Estados da Simulação Binária */
+#status-binario {
+    margin-top: 1rem;
+    padding: 1rem;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.desligado {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+.ligado {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    box-shadow: 0 0 10px rgba(46, 125, 50, 0.4);
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #777;
+    font-size: 0.9rem;
+    margin-top: 3rem;
+}
